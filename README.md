@@ -1,6 +1,6 @@
 # Hi, I'm Idan Biton 👋
 
-**Full Stack Developer** building end-to-end product features, from React and Next.js interfaces to Node.js and Python services running on AWS.
+**Full Stack Developer** building end-to-end product features, from React and Next.js interfaces to Next.js and Node.js services running on AWS.
 
 - 💼 2+ years shipping production features in startup teams: full-stack Next.js apps with TypeScript, REST APIs on PostgreSQL, AWS cloud services, and Docker environments managed with Devtron
 - 🤖 AI integration: building on LLMs like Claude, developing AI agents, orchestrator layers and agent factories, and coding daily with Claude, Codex and Cursor
@@ -21,7 +21,6 @@
 
 **Backend**
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23_.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
 
 **Databases**
@@ -36,6 +35,7 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 **AI & Agents**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-412991?style=flat&logo=openai&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white)
