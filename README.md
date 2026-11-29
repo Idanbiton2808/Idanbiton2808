@@ -6,6 +6,7 @@
 - 🤖 AI integration: building on LLMs like Claude, developing AI agents, orchestrator layers and agent factories, and coding daily with Claude, Codex and Cursor
 - 🎓 B.Sc. in Computer Science, HIT – Holon Institute of Technology
 - 🏆 1st place at the PHOENIX and Chegg hackathons
+- 🌐 Portfolio: **[idanbiton2808.github.io](https://idanbiton2808.github.io)**
 - 📫 Reach me at **idanbiton28@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/idan-biton/)
 
 ## 🛠️ Tech Stack
@@ -54,5 +55,6 @@
 
 Always happy to talk tech, products and collaborations. Feel free to reach out!
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-FFB627?style=for-the-badge&logo=googlechrome&logoColor=black)](https://idanbiton2808.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/idan-biton/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:idanbiton28@gmail.com)
